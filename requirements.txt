@@ -1,0 +1,2 @@
+pyagrum>=1.12.0
+matplotlib>=3.7.0
