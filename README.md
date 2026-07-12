@@ -223,7 +223,6 @@ Main libraries used:
 
 This project was completed as part of the **Decision Theory Under Uncertainty** course, Master AIDA, Université Paris Dauphine-PSL, Academic Year 2025-2026.
 
-Supervised by **Pr. Ben Amor Nahla**.
 
 ## Author
 
